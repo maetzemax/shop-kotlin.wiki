@@ -1,3 +1,3 @@
 # Pull Request
 
-Die Erstellung eines Pull Requests ist notwenig, wenn eine Änderung fertig implementiert wurde. Dabei wird von dem feature/hotfix/bug brunch auf den develop brunch referiert, damit diese wieder zusammengeführt werden können. Eine Vorrausetzung für diese Zusammenführung ist die Durchführung von mindestens einem Code-Review. Sind alle Änderungen in Ordnung, kann gemerged werden und der Ausgangsbrunch wird im Anschluss gelöscht, um Organisation beizubehalten.
+Die Erstellung eines Pull Requests ist notwenig, wenn eine Änderung fertig implementiert wurde. Dabei wird von dem feature/hotfix/bug brunch auf den develop brunch referiert, damit diese wieder zusammengeführt werden können. Eine Vorrausetzung für diese Zusammenführung ist die Durchführung von **mindestens einem** Code-Review. Sind alle Änderungen in Ordnung, kann gemerged werden und der Ausgangsbrunch wird im Anschluss gelöscht, um Organisation beizubehalten.
