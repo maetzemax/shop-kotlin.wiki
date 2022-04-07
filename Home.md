@@ -5,3 +5,4 @@ Hier aufgeführt sind alle Projektspezifischen Anforderungen und Voraussetzungen
 * [Brunch](https://github.com/maetzemax/shop-kotlin/wiki/Brunch)
 * [Pull Request](https://github.com/maetzemax/shop-kotlin/wiki/Pull-Request)
 * [Syntax](https://github.com/maetzemax/shop-kotlin/wiki/Syntax)
+* Documentation
