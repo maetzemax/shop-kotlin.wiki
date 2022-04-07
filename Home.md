@@ -2,6 +2,6 @@
 Hier aufgeführt sind alle Projektspezifischen Anforderungen und Voraussetzungen.
 
 * [Commit](https://github.com/maetzemax/shop-kotlin/wiki/Commit)
-* Brunch
+* [Brunch](https://github.com/maetzemax/shop-kotlin/wiki/Brunch)
 * Pull Request
 * Syntax
