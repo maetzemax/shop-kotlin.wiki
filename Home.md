@@ -6,3 +6,4 @@ Hier aufgeführt sind alle Projektspezifischen Anforderungen und Voraussetzungen
 * [Pull Request](https://github.com/maetzemax/shop-kotlin/wiki/Pull-Request)
 * [Syntax](https://github.com/maetzemax/shop-kotlin/wiki/Syntax)
 * [Documentation](https://github.com/maetzemax/shop-kotlin/wiki/Documentation)
+* [Firebase](https://github.com/maetzemax/shop-kotlin/wiki/Firebase)
