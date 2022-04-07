@@ -15,6 +15,6 @@ Der develop branch ist der Wichtigste, in Anbetracht der Entwicklung und Impleme
 ## Erstellung eines Branches
 
 Soll eine Implementierung stattfinden, so muss ein neuer Branch erstellt werden, Ausgangspunkt ist wie bereits erwähnt der develop branch.
-Bei der Namesgebung ist es in erster Linie wichtig anzugeben um was es sich handelt. Die Möglichkeiten diese einzuleiten sind feauture/..., hotfix/... und bug/... . Des weiteren soll angegeben werden um welches Issue es sich handelt z.B. feauture/#123-update-fonts.
+Bei der Namesgebung ist es in erster Linie wichtig anzugeben um was es sich handelt. Die Möglichkeiten diese einzuleiten sind feature/..., hotfix/... und bug/... . Des weiteren soll angegeben werden um welches Issue es sich handelt z.B. feauture/#123-update-fonts.
 
  
