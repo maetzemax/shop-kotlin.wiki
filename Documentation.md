@@ -8,7 +8,7 @@ Sind zwei von Kotlin angebotene Möglichkeiten eine Dokumentation generieren, da
 
 `./gradlew dokkaHtml dokkaHtmlMultiModule`
 
-Ist der Build erfolgreich gewesen, werden die Daten hier automatisch generiert, du öffnen ist dann die index.html Datei, mit einem beliebigen Browser.
+Ist der Build erfolgreich gewesen, werden die Daten hier (Projekt/build/dokka) automatisch generiert, du öffnen ist dann die index.html Datei, mit einem beliebigen Browser.
 
 <img src="https://user-images.githubusercontent.com/73952287/162964650-a915b82d-82b3-496a-99a4-e1524e040dff.gif" width="300" height="600" />
 
